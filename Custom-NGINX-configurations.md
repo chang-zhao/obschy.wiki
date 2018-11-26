@@ -1,5 +1,9 @@
 # Custom NGINX configurations
 
+This is the page I wrote for WNMP configuration; other NGINX installations use the same config options, except that on "production" server you use some different settings than on your local machine (such as IPs and 'hosts').
+
+See [this file in WNMP Wiki](https://github.com/wnmp/wnmp/wiki/Custom-NGINX-configurations).
+
 CONTENTS:
 
 - [How to use several different software engines](https://github.com/wnmp/wnmp/wiki/Custom-NGINX-configurations#how-to-use-several-different-software-engines)
