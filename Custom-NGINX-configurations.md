@@ -52,7 +52,7 @@ For example, after the "server" block was closed but before closing "html" block
         listen 127.0.0.1:80; # IPv4
         server_name phpmyadmin;
 
-        # Put your specific settings here:
+        # Put your specific settings here ("location"s and the like):
 
     }
 }
@@ -91,7 +91,7 @@ server {                     # HTTPS Server
     root    html/phpmyadmin/;   # <- Put here your actual root folder if you have changed it
     # <- or keep "root html" if you don't change the 'hosts' file; see description in the wiki below
 
-    # Put the further configs here: ...
+    # Put the further configs (such as "location"s) here: ...
 
 }
 ```
